@@ -1,0 +1,4 @@
+defaultProject: etl-project-503313
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.52
